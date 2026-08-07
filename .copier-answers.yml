@@ -1,0 +1,11 @@
+_commit: 1e35b56
+_src_path: https://github.com/monarch-initiative/cookiecutter-monarch-ingest.git
+copyright_year: '2026'
+email: vhench@unc.edu
+full_name: Ginnie Hench
+github_handle: gingin77
+github_org: monarch-initiative
+license: BSD-3-Clause
+project_description: Koza ingest for transforming AOPs into the Biolink model
+project_name: aop-ingest
+project_slug: aop_ingest
